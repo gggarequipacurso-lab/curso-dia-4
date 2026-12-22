@@ -4,6 +4,7 @@ __pycache__/
 .ipynb_checkpoints/
 # Archivos que generan los ejercicios
 chroma/
+indice_local.json
 operaciones.csv
 agencias.png
 trozos_*.json
